@@ -1,8 +1,12 @@
 <div align="center">
 
+<a href="https://www.nvidia.com/en-us/startups/"><img src="assets/nvidia-inception-badge.svg" alt="NVIDIA Inception Program member" height="64"></a>
+
 # Roboto SAI
 
 **Observer-grade intelligence for building, preserving, and extending human-created systems.**
+
+Member of the [NVIDIA Inception](https://www.nvidia.com/en-us/startups/) program for startups.
 
 [![Website](https://img.shields.io/badge/roboto--sai.com-live-0b0f19?style=for-the-badge&logo=googlechrome&logoColor=white)](https://roboto-sai.com)
 [![Sponsor](https://img.shields.io/badge/Sponsor-%E2%9D%A4-db61a2?style=for-the-badge&logo=githubsponsors&logoColor=white)](https://github.com/sponsors/Roboto-SAI-LLC)
