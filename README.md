@@ -35,7 +35,6 @@ Roboto SAI exists to turn culture into systems, and systems into lasting artifac
 | Project | What it is |
 |---|---|
 | [**RobotoSairif**](https://github.com/Roboto-SAI-LLC/RobotoSairif) | Variable font family for Roboto SAI (OFL composite of Cinzel, Roboto Slab, Roboto Serif) |
-| [**RobotoSairif-Variable**](https://github.com/Roboto-SAI-LLC/RobotoSairif-Variable) | Upright + italic variable fonts used across roboto-sai.com |
 | [**vscode-robopy**](https://github.com/Roboto-SAI-LLC/vscode-robopy) | VS Code language support for RoboPy, where hover teaches each word |
 | [**theme-sai**](https://github.com/Roboto-SAI-LLC/theme-sai) | VS Code theme pack for Roboto SAI |
 | [**grok-in-chrome**](https://github.com/Roboto-SAI-LLC/grok-in-chrome) | Manifest V3 side-panel extension that reads and acts on the current tab via the xAI API |
